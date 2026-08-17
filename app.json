@@ -1,5 +1,6 @@
 {
   "expo": {
+    "scheme": "checklist",
     "name": "checklist",
     "slug": "checklist",
     "version": "1.0.0",
@@ -19,7 +20,12 @@
       "predictiveBackGestureEnabled": false
     },
     "web": {
+      "bundler": "metro",
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font"
+    ]
   }
 }
